@@ -11,8 +11,8 @@ def main():
             row = list(line.strip())
             print(row)
 
-            # start with the shortest possible length and go up
-            for patternLen in range(1, len(row)):
+            # start with the shortest possible pattern length and go up
+            for patternLen in range(1, len(row) + 1):
                 print(f"let's try pattern length {patternLen}")
                 uniqueCharsPerCol = [set() for _ in range(patternLen)]
                 for col in range(len(row)):
